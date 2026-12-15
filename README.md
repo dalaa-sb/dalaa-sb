@@ -52,16 +52,18 @@ Open to Business Analyst roles where data, AI and real business problems meet.
 
 ### Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,react,js,postgres,mysql,mongodb,sklearn,git,github,vscode&perline=12&theme=dark" />
-</p>
-
+<p align="center"><b>Analysis & BI</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/IBM_Cognos-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logoColor=white" />
+</p>
+
+<p align="center"><b>Development</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,react,js,postgres,mysql,mongodb,sklearn,git,github,vscode&perline=12&theme=dark" />
 </p>
 
 ---
@@ -70,38 +72,34 @@ Open to Business Analyst roles where data, AI and real business problems meet.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4>👁️ <a href="https://github.com/dalaa-sb/aaynak-aal-raj3a">AAR: Airport Security Monitoring</a></h4>
-      Real-time queue counting and people tracking for airport security lines, with a live dashboard for each role. Team lead of four: owned requirements, the BRD and the backend.
+      <a href="https://github.com/dalaa-sb/aaynak-aal-raj3a"><img src="https://raw.githubusercontent.com/dalaa-sb/aaynak-aal-raj3a/main/docs/screenshots/dashboard.png" width="100%" alt="AAR dashboard" /></a>
+      <br/>
+      Concept demo for Lebanese General Security: AI queue monitoring with live alerts, wait-time prediction and a trilingual dashboard. Team lead of four: owned requirements, the BRD and the backend. <b>Graded A-.</b>
       <br/><br/>
       <img src="https://img.shields.io/badge/YOLOv8-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/FastAPI-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/React-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/MongoDB-161B33?style=flat-square" />
     </td>
-    <td width="50%" valign="top">
-      <h4>🏦 <a href="https://github.com/dalaa-sb/python-bank-simulator">Central D Bank Simulator</a></h4>
-      Banking simulator with encrypted storage, secure PINs, multi-currency transfers at live rates and fraud flagging.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-161B33?style=flat-square" />
-      <img src="https://img.shields.io/badge/SQLAlchemy-161B33?style=flat-square" />
-      <img src="https://img.shields.io/badge/scikit--learn-161B33?style=flat-square" />
-      <img src="https://img.shields.io/badge/OpenAI_API-161B33?style=flat-square" />
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🏙️ <a href="https://github.com/dalaa-sb/dubai-real-estate-analysis">Dubai Real Estate Analysis</a></h4>
+      <a href="https://github.com/dalaa-sb/dubai-real-estate-analysis"><img src="https://raw.githubusercontent.com/dalaa-sb/dubai-real-estate-analysis/main/assets/dashboard-overview.png" width="100%" alt="Dubai dashboard" /></a>
+      <br/>
       Power BI dashboard on Dubai property pricing, community value and risk, with a data-quality review that corrected the average deal price by 43%.
       <br/><br/>
       <img src="https://img.shields.io/badge/Power_BI-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/DAX-161B33?style=flat-square" />
-      <img src="https://img.shields.io/badge/Power_Query-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/Data_Quality-161B33?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h4>🌍 <a href="https://github.com/dalaa-sb/global-developer-insights">Global Developer Insights</a></h4>
-      Stack Overflow survey analysis comparing the tech developers use today with what they want to learn next.
+      <a href="https://github.com/dalaa-sb/global-developer-insights"><img src="https://raw.githubusercontent.com/dalaa-sb/global-developer-insights/main/assets/current-technology-usage.png" width="100%" alt="Developer insights dashboard" /></a>
+      <br/>
+      65,000+ Stack Overflow responses turned into a clear view of what developers use today and what they plan to learn next.
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/Pandas-161B33?style=flat-square" />
@@ -110,16 +108,7 @@ Open to Business Analyst roles where data, AI and real business problems meet.
   </tr>
 </table>
 
----
-
-### Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dalaa-sb/dalaa-sb/output/snake-dark.svg" />
-    <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/dalaa-sb/dalaa-sb/output/snake-light.svg" />
-  </picture>
-</p>
+**Also built:** 🏦 [Central D Bank Simulator](https://github.com/dalaa-sb/python-bank-simulator), a Python banking simulator with encrypted storage, secure PINs, live multi-currency transfers and fraud flagging.
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:818CF8,100:22D3EE&height=100&section=footer" />
