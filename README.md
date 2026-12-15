@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:818CF8,100:161B33&height=200&section=header&text=Hi,%20I'm%20Dalaa&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Business%20Analysis%20%C2%B7%20Data%20Insights%20%C2%B7%20AI-Enabled%20Solutions&descSize=17&descAlignY=58" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:818CF8,100:A78BFA&height=200&section=header&text=Hi,%20I'm%20Dalaa&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Business%20Analysis%20%C2%B7%20Data%20Insights%20%C2%B7%20AI-Enabled%20Solutions&descSize=17&descAlignY=58" />
 </p>
 
 <p align="center">
@@ -92,11 +92,12 @@ Open to Business Analyst roles where data, AI and real business problems meet.
   <tr>
     <td width="50%" valign="top">
       <h4>🏙️ <a href="https://github.com/dalaa-sb/dubai-real-estate-analysis">Dubai Real Estate Analysis</a></h4>
-      Power BI dashboard on DLD property transactions: price trends, community performance and investment risk.
+      Power BI dashboard on Dubai property pricing, community value and risk, with a data-quality review that corrected the average deal price by 43%.
       <br/><br/>
       <img src="https://img.shields.io/badge/Power_BI-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/DAX-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/Power_Query-161B33?style=flat-square" />
+      <img src="https://img.shields.io/badge/Data_Quality-161B33?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h4>🌍 <a href="https://github.com/dalaa-sb/global-developer-insights">Global Developer Insights</a></h4>
@@ -121,5 +122,5 @@ Open to Business Analyst roles where data, AI and real business problems meet.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161B33,50:818CF8,100:22D3EE&height=100&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:818CF8,100:22D3EE&height=100&section=footer" />
 </p>
