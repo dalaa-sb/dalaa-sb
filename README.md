@@ -36,14 +36,14 @@ Open to Business Analyst roles where data, AI and real business problems meet.
       <sub>Power BI, SQL and KPIs</sub>
     </td>
     <td width="25%" align="center" valign="top">
+      <h3>🛡️</h3>
+      <b>Governance & risk</b><br/>
+      <sub>Risk registers, controls and go-live readiness</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
       <h3>🤖</h3>
       <b>AI-enabled solutions</b><br/>
       <sub>Computer vision and generative AI</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <h3>💻</h3>
-      <b>Development</b><br/>
-      <sub>APIs, backends and web apps</sub>
     </td>
   </tr>
 </table>
@@ -86,6 +86,16 @@ Open to Business Analyst roles where data, AI and real business problems meet.
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>🛡️ <a href="https://github.com/dalaa-sb/risk-governance-dashboard">Technology Project Governance & Risk</a></h4>
+      <a href="https://github.com/dalaa-sb/risk-governance-dashboard"><img src="https://raw.githubusercontent.com/dalaa-sb/risk-governance-dashboard/main/assets/executive-dashboard.png" width="100%" alt="Risk governance dashboard" /></a>
+      <br/>
+      Risk register, controls, actions and a one-page management report for an enterprise platform rollout, ending in a conditional go-live recommendation.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Power_BI-161B33?style=flat-square" />
+      <img src="https://img.shields.io/badge/GRC-161B33?style=flat-square" />
+      <img src="https://img.shields.io/badge/Risk_Management-161B33?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
       <h4>🏙️ <a href="https://github.com/dalaa-sb/dubai-real-estate-analysis">Dubai Real Estate Analysis</a></h4>
       <a href="https://github.com/dalaa-sb/dubai-real-estate-analysis"><img src="https://raw.githubusercontent.com/dalaa-sb/dubai-real-estate-analysis/main/assets/dashboard-overview.png" width="100%" alt="Dubai dashboard" /></a>
       <br/>
@@ -95,17 +105,9 @@ Open to Business Analyst roles where data, AI and real business problems meet.
       <img src="https://img.shields.io/badge/DAX-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/Data_Quality-161B33?style=flat-square" />
     </td>
-    <td width="50%" valign="top">
-      <h4>🌍 <a href="https://github.com/dalaa-sb/global-developer-insights">Global Developer Insights</a></h4>
-      <a href="https://github.com/dalaa-sb/global-developer-insights"><img src="https://raw.githubusercontent.com/dalaa-sb/global-developer-insights/main/assets/current-technology-usage.png" width="100%" alt="Developer insights dashboard" /></a>
-      <br/>
-      65,000+ Stack Overflow responses turned into a clear view of what developers use today and what they plan to learn next.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-161B33?style=flat-square" />
-      <img src="https://img.shields.io/badge/Pandas-161B33?style=flat-square" />
-      <img src="https://img.shields.io/badge/IBM_Cognos-161B33?style=flat-square" />
-    </td>
   </tr>
 </table>
 
-**Also built:** 🏦 [Central D Bank Simulator](https://github.com/dalaa-sb/python-bank-simulator), a Python banking simulator with encrypted storage, secure PINs, live multi-currency transfers and fraud flagging.
+**Also built:**
+- 🌍 [Global Developer Insights](https://github.com/dalaa-sb/global-developer-insights): 65,000+ Stack Overflow responses turned into a view of what developers use today and plan to learn next.
+- 🏦 [Central D Bank Simulator](https://github.com/dalaa-sb/python-bank-simulator): Python banking simulator with encrypted storage, secure PINs, live multi-currency transfers and fraud flagging.
