@@ -1,14 +1,14 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:818CF8,100:A78BFA&height=200&section=header&text=Hi,%20I'm%20Dalaa&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Business%20Analysis%20%C2%B7%20Data%20Insights%20%C2%B7%20AI-Enabled%20Solutions&descSize=17&descAlignY=58" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1E3A8A,100:6366F1&height=170&section=header&text=Dalaa%20El%20Sabbagh&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Business%20Analyst%20%C2%B7%20Data%20Insights%20%C2%B7%20AI-Enabled%20Solutions&descSize=18&descAlignY=66" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=Business+Analyst+bridging+business+and+AI;I+turn+business+problems+into+working+solutions;Based+in+Abu+Dhabi+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=640&lines=Bridging+business+needs+and+AI-enabled+solutions;Turning+business+problems+into+working+solutions;Based+in+Abu+Dhabi+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing intro" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dalaasabbagh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" /></a>
-  <a href="mailto:dalaaelsabbagh@gmail.com"><img src="https://img.shields.io/badge/Email-818CF8?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:dalaaelsabbagh@gmail.com"><img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -109,7 +109,3 @@ Open to Business Analyst roles where data, AI and real business problems meet.
 </table>
 
 **Also built:** 🏦 [Central D Bank Simulator](https://github.com/dalaa-sb/python-bank-simulator), a Python banking simulator with encrypted storage, secure PINs, live multi-currency transfers and fraud flagging.
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:818CF8,100:22D3EE&height=100&section=footer" />
-</p>
