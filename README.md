@@ -1,24 +1,23 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:818CF8,100:161B33&height=200&section=header&text=Hi,%20I'm%20Dalaa&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%20Agents%20%C2%B7%20Business%20Analysis%20%C2%B7%20Development&descSize=17&descAlignY=58" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:818CF8,100:161B33&height=200&section=header&text=Hi,%20I'm%20Dalaa&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Business%20Analysis%20%C2%B7%20Data%20Insights%20%C2%B7%20AI-Enabled%20Solutions&descSize=17&descAlignY=58" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=I+build+AI+agents+and+automations;I+turn+business+problems+into+working+solutions;Based+in+Abu+Dhabi+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=Business+Analyst+bridging+business+and+AI;I+turn+business+problems+into+working+solutions;Based+in+Abu+Dhabi+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing intro" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dalaasabbagh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" /></a>
   <a href="mailto:dalaaelsabbagh@gmail.com"><img src="https://img.shields.io/badge/Email-818CF8?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=dalaa-sb&style=for-the-badge&color=22D3EE&label=VISITORS" />
 </p>
 
 ---
 
 ### About me
 
-I'm Dalaa, a Computer Science grad based in Abu Dhabi. I build things that help businesses run smarter, from AI agents and automations to dashboards and full-stack apps.
+I'm Dalaa, a Computer Science graduate and Business Analyst based in Abu Dhabi. I bring structure to vague ideas: understanding what people actually need, turning it into clear requirements, and making sure the solution gets delivered.
 
-Open to full-time roles, freelance work and consulting. Let's talk.
+Open to Business Analyst roles where data, AI and real business problems meet.
 
 ---
 
@@ -27,24 +26,24 @@ Open to full-time roles, freelance work and consulting. Let's talk.
 <table>
   <tr>
     <td width="25%" align="center" valign="top">
-      <h3>🤖</h3>
-      <b>AI agents & automation</b><br/>
-      <sub>Agents, workflows and computer vision</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
       <h3>📊</h3>
       <b>Business analysis</b><br/>
-      <sub>Requirements, processes and dashboards</sub>
+      <sub>Requirements, use cases and BRDs</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <h3>📈</h3>
+      <b>Data & dashboards</b><br/>
+      <sub>Power BI, SQL and KPIs</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <h3>🤖</h3>
+      <b>AI-enabled solutions</b><br/>
+      <sub>Computer vision and generative AI</sub>
     </td>
     <td width="25%" align="center" valign="top">
       <h3>💻</h3>
       <b>Development</b><br/>
       <sub>APIs, backends and web apps</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <h3>🧩</h3>
-      <b>Consulting</b><br/>
-      <sub>Finding where tech and AI fit</sub>
     </td>
   </tr>
 </table>
@@ -54,14 +53,12 @@ Open to full-time roles, freelance work and consulting. Let's talk.
 ### Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,js,mongodb,mysql,azure,tensorflow,sklearn,git,github,vscode&perline=12&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,react,js,postgres,mysql,mongodb,git,github,vscode&perline=11&theme=dark" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" />
   <img src="https://img.shields.io/badge/IBM_Cognos-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
   <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logoColor=white" />
 </p>
@@ -74,7 +71,7 @@ Open to full-time roles, freelance work and consulting. Let's talk.
   <tr>
     <td width="50%" valign="top">
       <h4>👁️ <a href="https://github.com/dalaa-sb/aaynak-aal-raj3a">AAR: Airport Security Monitoring</a></h4>
-      Real-time queue counting and people tracking for airport security lines, with a live dashboard for each role. Led the AI and backend in a team of four.
+      Real-time queue counting and people tracking for airport security lines, with a live dashboard for each role. Team lead of four: owned requirements, the BRD and the backend.
       <br/><br/>
       <img src="https://img.shields.io/badge/YOLOv8-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/FastAPI-161B33?style=flat-square" />
