@@ -113,5 +113,6 @@ Open to Business Analyst roles where data, AI and real business problems meet.
 </table>
 
 **Also built:**
+- 📦 [Procure-to-Delivery Ops Agent](https://github.com/dalaa-sb/procure-ops-agent): flags purchase orders likely to arrive late and says why, answers questions in plain English, and drafts supplier follow-ups a person approves. Built from my own business analysis pack, on synthetic data, with 312 automated tests.
 - 🌍 [Global Developer Insights](https://github.com/dalaa-sb/global-developer-insights): 65,000+ Stack Overflow responses turned into a view of what developers use today and plan to learn next.
 - 🏦 [Central D Bank Simulator](https://github.com/dalaa-sb/python-bank-simulator): Python banking simulator with encrypted storage, hashed PINs, all-or-nothing multi-currency transfers and automated tests.
