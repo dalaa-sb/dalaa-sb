@@ -80,7 +80,7 @@ Open to Business Analyst roles where data, AI and real business problems meet.
       <h4>👁️ <a href="https://github.com/dalaa-sb/aaynak-aal-raj3a">AAR: Airport Security Monitoring</a></h4>
       <a href="https://github.com/dalaa-sb/aaynak-aal-raj3a"><img src="https://raw.githubusercontent.com/dalaa-sb/aaynak-aal-raj3a/main/docs/screenshots/dashboard.png" width="100%" alt="AAR dashboard" /></a>
       <br/>
-      Concept demo for Lebanese General Security: AI queue monitoring with live alerts, wait-time prediction and a trilingual dashboard. Team lead of four: owned requirements, the BRD and the backend. <b>Graded A-.</b>
+      Student concept demo, not an official General Security service: AI queue monitoring with live alerts, wait-time prediction and a trilingual dashboard. Team lead of four: owned requirements, the BRD and the backend. <b>Graded A-.</b>
       <br/><br/>
       <img src="https://img.shields.io/badge/YOLOv8-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/FastAPI-161B33?style=flat-square" />
@@ -103,7 +103,7 @@ Open to Business Analyst roles where data, AI and real business problems meet.
       <h4>🏙️ <a href="https://github.com/dalaa-sb/dubai-real-estate-analysis">Dubai Real Estate Analysis</a></h4>
       <a href="https://github.com/dalaa-sb/dubai-real-estate-analysis"><img src="https://raw.githubusercontent.com/dalaa-sb/dubai-real-estate-analysis/main/assets/dashboard-overview.png" width="100%" alt="Dubai dashboard" /></a>
       <br/>
-      Power BI dashboard on Dubai property pricing, community value and risk, with a data-quality review that corrected the average deal price by 43%.
+      Power BI dashboard on a 35-row practice dataset, with a data-quality review that found two entry errors and corrected the average deal price by 43%.
       <br/><br/>
       <img src="https://img.shields.io/badge/Power_BI-161B33?style=flat-square" />
       <img src="https://img.shields.io/badge/DAX-161B33?style=flat-square" />
@@ -114,4 +114,4 @@ Open to Business Analyst roles where data, AI and real business problems meet.
 
 **Also built:**
 - 🌍 [Global Developer Insights](https://github.com/dalaa-sb/global-developer-insights): 65,000+ Stack Overflow responses turned into a view of what developers use today and plan to learn next.
-- 🏦 [Central D Bank Simulator](https://github.com/dalaa-sb/python-bank-simulator): Python banking simulator with encrypted storage, secure PINs, live multi-currency transfers and fraud flagging.
+- 🏦 [Central D Bank Simulator](https://github.com/dalaa-sb/python-bank-simulator): Python banking simulator with encrypted storage, hashed PINs, all-or-nothing multi-currency transfers and automated tests.
